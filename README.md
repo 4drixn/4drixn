@@ -2,7 +2,7 @@
 <br/>
 
 # Adrian
-Full Stack Developer · Chicago, Illinois
+Full Stack Developer · Dallas, Texas
 
 <br/>
 
